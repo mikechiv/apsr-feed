@@ -4,15 +4,7 @@
 <title>American Political Science Review</title>
 <link>https://www.cambridge.org/core/journals/american-political-science-review</link>
 <description>APSR FirstView articles and the latest published issue (via CrossRef)</description>
-<lastBuildDate>Sun, 06 Dec 2026 07:03:11 +0000</lastBuildDate>
-<item>
-<title>From Ballot Box to Cabinet Table: Electoral Trajectories and Government Participation in Multiparty Democracies</title>
-<link>https://doi.org/10.1017/s0003055426102056</link>
-<guid isPermaLink="false">10.1017/s0003055426102056</guid>
-<category>FirstView</category>
-<pubDate>Tue, 01 Dec 2026 13:47:55 +0000</pubDate>
-<description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: LANNY W. MARTIN, GEORG VANBERG&lt;br/&gt;&lt;br/&gt;Does electoral performance systematically shape which parties enter government in multiparty parliamentary democracies? Existing scholarship has produced mixed answers to this foundational question—answers complicated by the fact that elite bargaining intervenes between citizens’ electoral choices and party access to executive power. This ambivalence, we argue, reflects a failure to separate two channels through which election results can affect cabinet entry—a structural channel operating through seat distributions and a perceptual channel operating through the interpretation of gains and losses as public verdicts. We develop a design that conditions on coalition arithmetic to isolate the effect of electoral trajectories and apply it to 526 bargaining episodes in 17 European democracies (1945–2024). Holding structure constant, electoral losses—especially by incumbents—significantly reduce the probability of entering government, but only immediately after elections; vote gains confer no corresponding benefit. Public verdicts are thus more effective as instruments of sanction than as instruments of selection.</description>
-</item>
+<lastBuildDate>Sun, 06 Dec 2026 20:16:20 +0000</lastBuildDate>
 <item>
 <title>Do Incumbents Still Enjoy a Financial Advantage?</title>
 <link>https://doi.org/10.1017/s0003055426101932</link>
@@ -20,6 +12,14 @@
 <category>FirstView</category>
 <pubDate>Tue, 01 Dec 2026 13:47:55 +0000</pubDate>
 <description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: ANDREW C. W. MYERS, MARIA SILFA, ALEXANDER FOUIRNAIES, ANDREW B. HALL&lt;br/&gt;&lt;br/&gt;Incumbents have long enjoyed a substantial fundraising advantage in American elections, but it remains unclear whether this advantage has persisted as elections have become more partisan and nationalized in recent years. Pairing a regression discontinuity design with a comprehensive dataset covering U.S. House, Senate, gubernatorial, statewide executive, and state legislative elections, we present the first systematic evidence on the evolution of the financial incumbency advantage. Overall, we find that the financial advantage enjoyed by incumbents at all levels of government has declined 25%–50% over the last decade. This decline, however, is driven entirely by individual donors, and especially small-dollar donors; in contrast, the advantage among corporate political action committees has remained stable—or even increased. Taken together, these shifts reveal a campaign finance landscape that is increasingly shaped by partisanship on one side and strategic investment on the other.</description>
+</item>
+<item>
+<title>From Ballot Box to Cabinet Table: Electoral Trajectories and Government Participation in Multiparty Democracies</title>
+<link>https://doi.org/10.1017/s0003055426102056</link>
+<guid isPermaLink="false">10.1017/s0003055426102056</guid>
+<category>FirstView</category>
+<pubDate>Tue, 01 Dec 2026 13:47:55 +0000</pubDate>
+<description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: LANNY W. MARTIN, GEORG VANBERG&lt;br/&gt;&lt;br/&gt;Does electoral performance systematically shape which parties enter government in multiparty parliamentary democracies? Existing scholarship has produced mixed answers to this foundational question—answers complicated by the fact that elite bargaining intervenes between citizens’ electoral choices and party access to executive power. This ambivalence, we argue, reflects a failure to separate two channels through which election results can affect cabinet entry—a structural channel operating through seat distributions and a perceptual channel operating through the interpretation of gains and losses as public verdicts. We develop a design that conditions on coalition arithmetic to isolate the effect of electoral trajectories and apply it to 526 bargaining episodes in 17 European democracies (1945–2024). Holding structure constant, electoral losses—especially by incumbents—significantly reduce the probability of entering government, but only immediately after elections; vote gains confer no corresponding benefit. Public verdicts are thus more effective as instruments of sanction than as instruments of selection.</description>
 </item>
 <item>
 <title>Birds of a Feather Collude Together: Subnational Alignment and Corruption</title>
@@ -30,20 +30,20 @@
 <description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: LEOPOLDO FERGUSSON, ARTURO HARKER ROA, CARLOS MOLINA, JUAN CAMILO YAMÍN SILVA&lt;br/&gt;&lt;br/&gt;We examine how subnational partisan alignment influences corruption in clientelistic environments, focusing on the fabrication of “ghost” students to inflate education transfers to local governments in Colombia. Using a Regression Discontinuity Design, we find that partisan alignment between municipal mayors and departmental governors increases ghost students by 0.3 standard deviations, without improving genuine enrollment or student performance. Alignment also leads to more discretionary hiring, patronage-based outsourcing, and increased electoral fraud. The effects are strongest in municipalities with weaker institutions and entrenched clientelism. Alignment also raises the likelihood that mayors’ relatives are appointed to departmental posts and governors’ relatives to municipal posts, consistent with reciprocal patronage. These findings support the view that resource diversion benefits politicians with few benefits for local constituencies. Aligned politicians also experience better future electoral prospects, suggesting a breakdown in accountability. Our results highlight how clientelistic networks distort public service delivery, reinforcing the persistence of political corruption.</description>
 </item>
 <item>
-<title>Blood is Still Thicker Than Water: A Response to Lin’s Reappraisal and Reflections on Historical Political Economy</title>
-<link>https://doi.org/10.1017/s0003055426102135</link>
-<guid isPermaLink="false">10.1017/s0003055426102135</guid>
-<category>FirstView</category>
-<pubDate>Fri, 27 Nov 2026 07:37:01 +0000</pubDate>
-<description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: YUHUA WANG&lt;br/&gt;&lt;br/&gt;A recent reappraisal by Lin expands Wang’s (2022, American Political Science Review 116, 896–910) dataset and questions the robustness of its main finding. In this response, I clarify broader challenges of measurement, case selection, and inference in historical political economy. I show that my original finding—that kinship-network concentration is negatively associated with support for state-building reforms—remains robust across multiple coding strategies. I also acknowledge that two high-leverage cases, the Lü brothers, matter for inference; rather than treating them as removable anomalies, I argue that their extreme values are theoretically meaningful features of kinship-network structure. Finally, I engage Lin’s regional interpretation and show that regional status competition does not account for the observed relationship once measurement and estimation issues are addressed. More broadly, this exchange illustrates how transparent measurement and sustained dialogue between quantitative and qualitative evidence can generate cumulative knowledge from fragmentary historical archives.</description>
-</item>
-<item>
 <title>Do Politicians’ Errors in Understanding Public Opinion Persist When They Encounter Individual Constituents?</title>
 <link>https://doi.org/10.1017/s0003055426102238</link>
 <guid isPermaLink="false">10.1017/s0003055426102238</guid>
 <category>FirstView</category>
 <pubDate>Fri, 27 Nov 2026 07:37:01 +0000</pubDate>
 <description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: JACK LUCAS, LIOR SHEFFER, NOAM TITELMAN&lt;br/&gt;&lt;br/&gt;When thinking about public opinion, politicians commonly exhibit three general perceptual errors: a tendency to overestimate their constituents’ conservatism ( conservative bias ), a tendency to hold more accurate knowledge of privileged constituents than constituents in general ( privilege bias ), and a tendency to overestimate how much their constituents share their views ( projection bias ). Studies documenting these patterns invariably rely on assessing politicians’ perceptions of aggregated public opinion. In practice, however, politicians heavily prioritize and rely on the opinions of individual constituents, raising concerns about the external validity of these findings. Thus, in this article, we explore whether politicians’ common perceptual errors persist when they think about specific individual constituents, rather than aggregate public opinion. We assign more than 1,400 Canadian politicians to predict the ideology and issue positions of more than 4,000 randomly generated citizen profiles that vary by a host of salient sociodemographic and political factors. We then compare their evaluations to estimates of these citizens’ real-life positions drawn from a general population survey. We find that politicians do not exhibit conservative bias or privilege bias when making inferences about individual constituents. However, even when thinking about individual constituents, projection bias persists, and the perception errors it creates are amplified when politicians are more similar to their constituents. We discuss the implications of these findings for theories of political representation.</description>
+</item>
+<item>
+<title>Blood is Still Thicker Than Water: A Response to Lin’s Reappraisal and Reflections on Historical Political Economy</title>
+<link>https://doi.org/10.1017/s0003055426102135</link>
+<guid isPermaLink="false">10.1017/s0003055426102135</guid>
+<category>FirstView</category>
+<pubDate>Fri, 27 Nov 2026 07:37:01 +0000</pubDate>
+<description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: YUHUA WANG&lt;br/&gt;&lt;br/&gt;A recent reappraisal by Lin expands Wang’s (2022, American Political Science Review 116, 896–910) dataset and questions the robustness of its main finding. In this response, I clarify broader challenges of measurement, case selection, and inference in historical political economy. I show that my original finding—that kinship-network concentration is negatively associated with support for state-building reforms—remains robust across multiple coding strategies. I also acknowledge that two high-leverage cases, the Lü brothers, matter for inference; rather than treating them as removable anomalies, I argue that their extreme values are theoretically meaningful features of kinship-network structure. Finally, I engage Lin’s regional interpretation and show that regional status competition does not account for the observed relationship once measurement and estimation issues are addressed. More broadly, this exchange illustrates how transparent measurement and sustained dialogue between quantitative and qualitative evidence can generate cumulative knowledge from fragmentary historical archives.</description>
 </item>
 <item>
 <title>How Sociotropic Aesthetic Judgments Drive Opposition to Dense Housing Development</title>
@@ -262,20 +262,20 @@
 <description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: MARKUS PRIOR, TALBOT M. ANDREWS&lt;br/&gt;&lt;br/&gt;Abstract Timing of valence outcomes plays an important role in key theories of electoral choice, and different models place different emphases on past and future outcomes. Whereas sanctioning models consider only retrospective evaluations as an accountability mechanism, selection models hold that voters use past and proposed future conditions to infer the incumbent’s ability to deliver benefits. Drawing on four surveys run on six different samples, we demonstrate that voters prefer improving conditions in both retrospection and prospection. In retrospection, this pattern is difficult to distinguish from overweighting of temporally proximate conditions, which gave rise to the notion of “the myopic voter.” Distinguishing the two processes, we find that people do not ignore early datapoints and reward improving conditions (in both retrospection and prospection). This preference for improvement does not simply reflect an uncritical heuristic for upward trends. People are not universally myopic and many genuinely value improving aggregate conditions retrospectively and prospectively.</description>
 </item>
 <item>
-<title>A Democratic Theory of Labor Unions</title>
-<link>https://doi.org/10.1017/s0003055426101804</link>
-<guid isPermaLink="false">10.1017/s0003055426101804</guid>
-<category>FirstView</category>
-<pubDate>Thu, 30 Jul 2026 08:04:59 +0000</pubDate>
-<description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: STEVEN KLEIN&lt;br/&gt;&lt;br/&gt;Recently, political theorists have been increasingly concerned with the implications of democratic values for work. This article contributes to these debates by examining the main vehicle through which workers, historically, have sought democracy at work: the labor union. The article defends a vision of economic democracy that arises from the practice of labor unions. It then emphasizes the distinctive features of labor unions that make them potential vehicles for democracy in other domains. Labor unions are particularly important means of advancing democratic values for three reasons: (1) their ability to appeal to the short- and mid-term self-interest of their members; (2) their anchor in the material reproduction of society; and (3) that they rely on attitudes of cooperation and solidarity among their members. Yet these three features also point to potential limitations of labor unions as laboratories of democracy.</description>
-</item>
-<item>
 <title>Redistricting Reforms Reduce Gerrymandering by Constraining Partisan Actors</title>
 <link>https://doi.org/10.1017/s0003055426101610</link>
 <guid isPermaLink="false">10.1017/s0003055426101610</guid>
 <category>FirstView</category>
 <pubDate>Thu, 30 Jul 2026 08:04:59 +0000</pubDate>
 <description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: CORY McCARTAN, CHRISTOPHER T. KENNY, TYLER SIMKO, EMMA EBOWE, MICHAEL Y. ZHAO, KOSUKE IMAI&lt;br/&gt;&lt;br/&gt;Political actors often manipulate redistricting plans to gain electoral advantages, a process known as gerrymandering. Several states have implemented institutional reforms to address this problem, such as establishing map-drawing commissions. Estimating the impact of these reforms is challenging because each state structures its processes and rules differently. We model redistricting as a sequential game whose equilibrium solution summarizes multistep institutional interactions as a univariate score. We argue that this score measures the leeway political actors have over the partisan lean of the final plan. Our differences-in-differences analysis demonstrates that reforms reduce partisan bias and increase competitiveness by constraining partisan actors. We perform a counterfactual policy analysis to estimate the effects of enacting recent reforms nationwide. Though commissions are likely to reduce bias, reforms that restrict partisan actors in multiple ways, such as removing veto points (Michigan), are more effective than commissions where parties retain some control (Ohio).</description>
+</item>
+<item>
+<title>A Democratic Theory of Labor Unions</title>
+<link>https://doi.org/10.1017/s0003055426101804</link>
+<guid isPermaLink="false">10.1017/s0003055426101804</guid>
+<category>FirstView</category>
+<pubDate>Thu, 30 Jul 2026 08:04:59 +0000</pubDate>
+<description>[FirstView]&lt;br/&gt;&lt;br/&gt;Authors: STEVEN KLEIN&lt;br/&gt;&lt;br/&gt;Recently, political theorists have been increasingly concerned with the implications of democratic values for work. This article contributes to these debates by examining the main vehicle through which workers, historically, have sought democracy at work: the labor union. The article defends a vision of economic democracy that arises from the practice of labor unions. It then emphasizes the distinctive features of labor unions that make them potential vehicles for democracy in other domains. Labor unions are particularly important means of advancing democratic values for three reasons: (1) their ability to appeal to the short- and mid-term self-interest of their members; (2) their anchor in the material reproduction of society; and (3) that they rely on attitudes of cooperation and solidarity among their members. Yet these three features also point to potential limitations of labor unions as laboratories of democracy.</description>
 </item>
 <item>
 <title>Contested Governance and Civilian Prosocial Behavior: Evidence from Lab-in-the-Field Experiments in India</title>
